@@ -181,7 +181,7 @@ API Reverse Eng
 <br/>
 
 <div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=BurnYourEye&bg_color=0d1117&color=FF4444&line=FF8800&point=FF4444&area=true&hide_border=true&radius=8" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=BurnYourEye&bg_color=0d1117&color=FF4444&line=FF8800&point=ffffff&area=true&area_color=FF444430&hide_border=true" width="100%" alt="Activity Graph" />
 </div>
 
 ---
@@ -189,21 +189,17 @@ API Reverse Eng
 ## GitHub Trophies
 
 <div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=BurnYourEye&theme=radical&no-frame=true&no-bg=true&margin-w=6&column=7" width="100%" />
+<img src="https://github-profile-trophy.vercel.app/?username=BurnYourEye&theme=radical&no-frame=true&no-bg=true&margin-w=4&row=1&column=6" alt="trophies" />
 </div>
 
 
 ---
 
-## Contribution Snake
+## Contribution Graph
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BurnYourEye/BurnYourEye/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BurnYourEye/BurnYourEye/output/github-contribution-grid-snake.svg" />
-  <img alt="snake animation" src="https://raw.githubusercontent.com/BurnYourEye/BurnYourEye/output/github-contribution-grid-snake-dark.svg" />
-</picture>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=BurnYourEye&custom_title=BurnYourEye%20Contribution%20Graph&bg_color=0d1117&color=FF4444&line=FF8800&point=FFFFFF&area=true&hide_border=true" alt="Contribution Graph" width="100%" />
 
 </div>
 
