@@ -180,26 +180,13 @@ API Reverse Eng
 
 <br/>
 
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=BurnYourEye&bg_color=0d1117&color=FF4444&line=FF8800&point=ffffff&area=true&area_color=FF444430&hide_border=true" width="100%" alt="Activity Graph" />
-</div>
-
----
-
-## GitHub Trophies
-
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=BurnYourEye&theme=radical&no-frame=true&no-bg=true&margin-w=4&row=1&column=6" alt="trophies" />
-</div>
-
-
 ---
 
 ## Contribution Graph
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=BurnYourEye&custom_title=BurnYourEye%20Contribution%20Graph&bg_color=0d1117&color=FF4444&line=FF8800&point=FFFFFF&area=true&hide_border=true" alt="Contribution Graph" width="100%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BurnYourEye&theme=radical" alt="Contribution Graph" width="100%" />
 
 </div>
 
