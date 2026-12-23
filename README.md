@@ -141,35 +141,11 @@ WebSocket Analysis<br/>HTTP/2 Interception<br/>Binary Protocol RE<br/>Crypto Sch
 <br/>
 
 <div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=BurnYourEye&custom_title=Contribution%20Activity&bg_color=0d1117&color=FF6B81&line=FF4B5C&point=ffffff&area=true&area_color=FF4B5C20&hide_border=true&radius=6" width="100%" alt="activity graph" />
-</div>
-
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BurnYourEye&theme=radical" width="100%" alt="contribution graph" />
 <br/>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=BurnYourEye&theme=radical&no-frame=true&no-bg=true&margin-w=5&row=1&column=6" alt="trophies" />
-</div>
-
-<br/>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
-
-## 📈 Contribution Overview
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BurnYourEye&theme=radical" width="100%" alt="contribution overview" />
-
-<br/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=BurnYourEye&theme=radical" width="32%" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=BurnYourEye&theme=radical" width="32%" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=BurnYourEye&theme=radical&utcOffset=7" width="32%" />
-
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=BurnYourEye&theme=radical" width="32%" alt="repos per language" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=BurnYourEye&theme=radical" width="32%" alt="most commit language" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=BurnYourEye&theme=radical&utcOffset=7" width="32%" alt="productive time" />
 </div>
 
 <br/>
