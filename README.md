@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:541B32,100:FF4B5C&height=230&section=header&text=BurnYourEye&fontSize=62&fontColor=fff&animation=fadeIn&fontAlignY=35&desc=Android%20Engineer%20%26%20Security%20Researcher&descAlignY=58&descSize=18" alt="Animated BurnYourEye profile banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:541B32,100:FF4B5C&height=230&section=header&text=BurnYourEye&fontSize=62&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Android%20Engineer%20%26%20Security%20Researcher&descAlignY=58&descSize=18" alt="Twinkling animated BurnYourEye profile banner" />
 
 <br/>
 
